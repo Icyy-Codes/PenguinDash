@@ -10,7 +10,7 @@ After the hectic rush to setup the grounds, backgrounds and sprites i coded diff
 
 Lastly I added the finishing touches like the main menu and game over screens. Finally i completed my project.
 
-How to play the game : The character moves with the usual game keys, d for going forward, s for going backwards and space to jump.
+How to play the game : The character moves with the usual game keys, D for going forward, S for going backwards and space to jump.
 
 Main Goal : The game is an infinite game which never ends and the main motive is to keep getting a score higher than in your previous run.
 
